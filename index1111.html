@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+
+<html lang="ky">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Таза Кыргызстан — Таштандыны туура сорттойбуз</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;900&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --green-deep: #2D6A4F;
+    --green-mid: #40916C;
+    --mint: #95D5B2;
+    --mint-light: #D8F3DC;
+    --sand: #F5EBE0;
+    --sand-dark: #E8D5C4;
+    --brown: #8B5E3C;
+    --yellow: #F4A261;
+    --blue-bin: #3A86FF;
+    --text-dark: #1B2B22;
+    --text-mid: #3D5A45;
+    --white: #FEFEFE;
+  }
+
+- { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+font-family: ‘Nunito’, sans-serif;
+background: var(–sand);
+color: var(–text-dark);
+overflow-x: hidden;
+}
+
+/* ========== HERO ========== */
+.hero {
+min-height: 100vh;
+background: linear-gradient(135deg, #1B4332 0%, #2D6A4F 40%, #40916C 70%, #52B788 100%);
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+position: relative;
+overflow: hidden;
+padding: 40px 20px;
+text-align: center;
+}
+
+.hero::before {
+content: ‘’;
+position: absolute;
+inset: 0;
+background: url(“data:image/svg+xml,%3Csvg width=‘60’ height=‘60’ viewBox=‘0 0 60 60’ xmlns=‘http://www.w3.org/2000/svg’%3E%3Cg fill=‘none’ fill-rule=‘evenodd’%3E%3Cg fill=’%2395D5B2’ fill-opacity=‘0.06’%3E%3Ccircle cx=‘30’ cy=‘30’ r=‘20’/%3E%3C/g%3E%3C/g%3E%3C/svg%3E”);
+pointer-events: none;
+}
+
+.hero-bg-shapes {
+position: absolute;
+inset: 0;
+pointer-events: none;
+}
+
+.floating-item {
+position: absolute;
+font-size: 4rem;
+animation: float 6s ease-in-out infinite;
+opacity: 0.85;
+cursor: default;
+transition: transform 0.3s, filter 0.3s;
+filter: drop-shadow(0 8px 20px rgba(0,0,0,0.3));
+}
+.floating-item:hover { transform: scale(1.3) rotate(20deg) !important; filter: drop-shadow(0 12px 30px rgba(0,0,0,0.5)) brightness(1.2); }
+
+.fi-1 { top: 12%; left: 8%; animation-delay: 0s; }
+.fi-2 { top: 20%; right: 10%; animation-delay: 1.5s; }
+.fi-3 { bottom: 25%; left: 12%; animation-delay: 0.8s; }
+.fi-4 { bottom: 18%; right: 8%; animation-delay: 2.2s; }
+.fi-5 { top: 50%; left: 3%; animation-delay: 3s; }
+.fi-6 { top: 42%; right: 4%; animation-delay: 1.2s; }
+
+@keyframes float {
+0%, 100% { transform: translateY(0) rotate(0deg); }
+33% { transform: translateY(-18px) rotate(5deg); }
+66% { transform: translateY(-8px) rotate(-4deg); }
+}
+
+.hero-badge {
+background: rgba(149, 213, 178, 0.2);
+border: 1px solid rgba(149, 213, 178, 0.4);
+color: var(–mint);
+padding: 8px 20px;
+border-radius: 50px;
+font-family: ‘Unbounded’, sans-serif;
+font-size: 0.65rem;
+letter-spacing: 0.15em;
+text-transform: uppercase;
+margin-bottom: 28px;
+backdrop-filter: blur(10px);
+}
+
+.hero h1 {
+font-family: ‘Unbounded’, sans-serif;
+font-size: clamp(2rem, 6vw, 4.5rem);
+font-weight: 900;
+color: white;
+line-height: 1.1;
+max-width: 800px;
+margin-bottom: 20px;
+text-shadow: 0 4px 30px rgba(0,0,0,0.3);
+}
+
+.hero h1 span { color: var(–mint); }
+
+.hero p {
+color: rgba(255,255,255,0.8);
+font-size: clamp(1rem, 2.5vw, 1.25rem);
+max-width: 550px;
+margin-bottom: 44px;
+line-height: 1.7;
+}
+
+.hero-btns { display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; }
+
+.btn-primary {
+background: var(–mint);
+color: var(–green-deep);
+padding: 16px 36px;
+border-radius: 50px;
+font-family: ‘Unbounded’, sans-serif;
+font-size: 0.85rem;
+font-weight: 700;
+border: none;
+cursor: pointer;
+text-decoration: none;
+transition: all 0.3s;
+display: inline-block;
+box-shadow: 0 8px 30px rgba(149, 213, 178, 0.4);
+}
+.btn-primary:hover { transform: translateY(-3px); box-shadow: 0 14px 40px rgba(149, 213, 178, 0.6); }
+
+.btn-secondary {
+background: transparent;
+color: white;
+padding: 16px 36px;
+border-radius: 50px;
+font-family: ‘Unbounded’, sans-serif;
+font-size: 0.85rem;
+font-weight: 700;
+border: 2px solid rgba(255,255,255,0.4);
+cursor: pointer;
+text-decoration: none;
+transition: all 0.3s;
+display: inline-block;
+}
+.btn-secondary:hover { background: rgba(255,255,255,0.1); border-color: white; }
+
+/* Live Counter */
+.live-counter {
+position: absolute;
+bottom: 40px;
+left: 50%;
+transform: translateX(-50%);
+background: rgba(255,255,255,0.08);
+backdrop-filter: blur(20px);
+border: 1px solid rgba(255,255,255,0.15);
+border-radius: 20px;
+padding: 16px 32px;
+display: flex;
+align-items: center;
+gap: 16px;
+white-space: nowrap;
+}
+
+.live-dot {
+width: 10px; height: 10px;
+background: #4ade80;
+border-radius: 50%;
+animation: pulse 2s infinite;
+flex-shrink: 0;
+}
+@keyframes pulse { 0%,100%{box-shadow:0 0 0 0 rgba(74,222,128,0.7)} 50%{box-shadow:0 0 0 8px rgba(74,222,128,0)} }
+
+.live-counter span { color: white; font-size: 0.9rem; }
+.live-counter strong { color: var(–mint); font-family: ‘Unbounded’, sans-serif; font-size: 1.1rem; }
+
+/* ========== NAV ========== */
+nav {
+position: fixed;
+top: 0; left: 0; right: 0;
+z-index: 1000;
+padding: 16px 40px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+transition: all 0.3s;
+}
+nav.scrolled {
+background: rgba(27, 67, 50, 0.95);
+backdrop-filter: blur(20px);
+box-shadow: 0 4px 30px rgba(0,0,0,0.2);
+}
+.nav-logo {
+font-family: ‘Unbounded’, sans-serif;
+font-weight: 900;
+font-size: 1rem;
+color: white;
+text-decoration: none;
+display: flex;
+align-items: center;
+gap: 10px;
+}
+.nav-logo span { font-size: 1.5rem; }
+.nav-links { display: flex; gap: 28px; }
+.nav-links a {
+color: rgba(255,255,255,0.8);
+text-decoration: none;
+font-size: 0.85rem;
+font-weight: 600;
+transition: color 0.2s;
+}
+.nav-links a:hover { color: var(–mint); }
+
+/* ========== SECTIONS ========== */
+.section { padding: 100px 20px; max-width: 1100px; margin: 0 auto; }
+
+.section-label {
+font-family: ‘Unbounded’, sans-serif;
+font-size: 0.65rem;
+letter-spacing: 0.2em;
+text-transform: uppercase;
+color: var(–green-mid);
+margin-bottom: 12px;
+}
+
+.section-title {
+font-family: ‘Unbounded’, sans-serif;
+font-size: clamp(1.6rem, 4vw, 2.8rem);
+font-weight: 900;
+color: var(–text-dark);
+line-height: 1.15;
+margin-bottom: 16px;
+}
+
+.section-sub {
+color: var(–text-mid);
+font-size: 1.05rem;
+line-height: 1.7;
+max-width: 600px;
+margin-bottom: 60px;
+}
+
+/* ========== SORTING BINS ========== */
+.bins-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+gap: 20px;
+}
+
+.bin-card {
+border-radius: 24px;
+padding: 32px 24px;
+cursor: pointer;
+transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+position: relative;
+overflow: hidden;
+border: 2px solid transparent;
+}
+.bin-card::before {
+content: ‘’;
+position: absolute;
+inset: 0;
+opacity: 0.06;
+background: repeating-diagonal-lines;
+}
+.bin-card:hover { transform: translateY(-8px) scale(1.02); }
+.bin-card.active { transform: translateY(-12px) scale(1.04); }
+
+.bin-blue { background: linear-gradient(145deg, #1e4fc7, #3A86FF); color: white; }
+.bin-yellow { background: linear-gradient(145deg, #c97a1e, #F4A261); color: white; }
+.bin-green { background: linear-gradient(145deg, #1B4332, #2D6A4F); color: white; }
+.bin-brown { background: linear-gradient(145deg, #5c3920, #8B5E3C); color: white; }
+
+.bin-icon { font-size: 3.5rem; margin-bottom: 16px; display: block; }
+.bin-title { font-family: ‘Unbounded’, sans-serif; font-size: 1.1rem; font-weight: 700; margin-bottom: 6px; }
+.bin-subtitle { font-size: 0.85rem; opacity: 0.85; margin-bottom: 20px; }
+
+.bin-items {
+display: none;
+margin-top: 16px;
+border-top: 1px solid rgba(255,255,255,0.2);
+padding-top: 16px;
+}
+.bin-items.show { display: block; }
+.bin-items h4 { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 8px; opacity: 0.7; }
+.bin-item { font-size: 0.85rem; padding: 4px 0; display: flex; align-items: center; gap: 8px; }
+.bin-item::before { content: ‘✓’; opacity: 0.8; font-weight: 700; }
+.bin-item.no::before { content: ‘✗’; }
+.bin-item.no { opacity: 0.6; text-decoration: line-through; }
+
+/* ========== GAME ========== */
+#game-section {
+background: linear-gradient(180deg, var(–sand) 0%, #e8f5e9 50%, var(–sand) 100%);
+}
+
+.game-wrapper {
+background: linear-gradient(160deg, #1B2B22, #2D6A4F);
+border-radius: 32px;
+padding: 40px;
+position: relative;
+overflow: hidden;
+box-shadow: 0 30px 80px rgba(27,43,34,0.4);
+min-height: 520px;
+}
+
+.game-wrapper::before {
+content: ‘’;
+position: absolute;
+top: -100px; left: -100px;
+width: 300px; height: 300px;
+background: radial-gradient(circle, rgba(149,213,178,0.15), transparent);
+border-radius: 50%;
+}
+
+.game-header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+margin-bottom: 24px;
+flex-wrap: wrap;
+gap: 16px;
+}
+
+.game-title {
+font-family: ‘Unbounded’, sans-serif;
+color: white;
+font-size: 1.2rem;
+font-weight: 700;
+}
+
+.game-stats { display: flex; gap: 24px; }
+.stat-box {
+background: rgba(255,255,255,0.08);
+border: 1px solid rgba(255,255,255,0.1);
+border-radius: 14px;
+padding: 10px 20px;
+text-align: center;
+}
+.stat-val { font-family: ‘Unbounded’, sans-serif; color: var(–mint); font-size: 1.3rem; font-weight: 700; }
+.stat-label { color: rgba(255,255,255,0.5); font-size: 0.7rem; margin-top: 2px; }
+
+#game-arena {
+position: relative;
+height: 320px;
+background: rgba(0,0,0,0.2);
+border-radius: 20px;
+overflow: hidden;
+border: 1px solid rgba(255,255,255,0.08);
+margin-bottom: 24px;
+}
+
+.arena-flash {
+position: absolute;
+inset: 0;
+pointer-events: none;
+opacity: 0;
+border-radius: 20px;
+transition: opacity 0.1s;
+z-index: 10;
+}
+
+.trash-item {
+position: absolute;
+font-size: 2.5rem;
+cursor: grab;
+transition: transform 0.2s;
+z-index: 5;
+user-select: none;
+filter: drop-shadow(0 4px 12px rgba(0,0,0,0.4));
+}
+.trash-item:hover { transform: scale(1.2); }
+.trash-item:active { cursor: grabbing; transform: scale(1.15); }
+
+.game-bins {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 12px;
+}
+
+.game-bin {
+border-radius: 16px;
+padding: 14px 8px;
+text-align: center;
+cursor: pointer;
+transition: all 0.3s;
+border: 2px solid transparent;
+font-size: 0.7rem;
+font-weight: 700;
+text-transform: uppercase;
+letter-spacing: 0.05em;
+color: white;
+}
+.game-bin:hover { transform: translateY(-4px); }
+.game-bin.hit { animation: binHit 0.4s cubic-bezier(0.34,1.56,0.64,1); }
+@keyframes binHit { 0%{transform:scale(1)} 50%{transform:scale(1.2)} 100%{transform:scale(1)} }
+
+.gb-blue { background: linear-gradient(145deg, #1e4fc7, #3A86FF); }
+.gb-yellow { background: linear-gradient(145deg, #c97a1e, #F4A261); }
+.gb-green { background: linear-gradient(145deg, #1B4332, #40916C); }
+.gb-brown { background: linear-gradient(145deg, #5c3920, #8B5E3C); }
+
+.game-bin .bin-emoji { font-size: 1.8rem; margin-bottom: 6px; }
+
+.btn-start-game {
+background: var(–mint);
+color: var(–green-deep);
+padding: 14px 36px;
+border-radius: 50px;
+font-family: ‘Unbounded’, sans-serif;
+font-size: 0.85rem;
+font-weight: 700;
+border: none;
+cursor: pointer;
+transition: all 0.3s;
+box-shadow: 0 8px 30px rgba(149,213,178,0.3);
+display: block;
+margin: 0 auto;
+}
+.btn-start-game:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(149,213,178,0.5); }
+
+.game-result {
+display: none;
+text-align: center;
+padding: 40px;
+color: white;
+}
+.game-result.show { display: block; }
+.result-emoji { font-size: 4rem; margin-bottom: 16px; }
+.result-title { font-family: ‘Unbounded’, sans-serif; font-size: 1.6rem; font-weight: 900; color: var(–mint); margin-bottom: 12px; }
+.result-text { font-size: 1.05rem; opacity: 0.9; line-height: 1.6; margin-bottom: 28px; }
+.result-stats { display: flex; justify-content: center; gap: 32px; margin-bottom: 32px; flex-wrap: wrap; }
+.result-stat { background: rgba(255,255,255,0.08); border-radius: 16px; padding: 16px 24px; }
+.result-stat-val { font-family: ‘Unbounded’, sans-serif; font-size: 1.8rem; color: var(–mint); }
+.result-stat-label { font-size: 0.8rem; opacity: 0.7; margin-top: 4px; }
+
+/* Game current item display */
+.current-item-display {
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+text-align: center;
+color: white;
+pointer-events: none;
+}
+.current-emoji { font-size: 5rem; filter: drop-shadow(0 8px 20px rgba(0,0,0,0.5)); animation: itemPop 0.4s cubic-bezier(0.34,1.56,0.64,1); }
+@keyframes itemPop { from{transform:scale(0) rotate(-20deg)} to{transform:scale(1) rotate(0)} }
+.current-name { color: rgba(255,255,255,0.8); font-size: 1rem; margin-top: 8px; font-weight: 700; }
+.current-hint { color: rgba(255,255,255,0.5); font-size: 0.8rem; margin-top: 4px; }
+.game-idle-msg { color: rgba(255,255,255,0.5); font-size: 1rem; text-align: center; padding: 80px 20px; }
+
+/* ========== CALCULATOR ========== */
+.calc-wrapper {
+background: white;
+border-radius: 32px;
+padding: 48px;
+box-shadow: 0 20px 60px rgba(45, 106, 79, 0.12);
+border: 2px solid var(–mint-light);
+}
+
+.calc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+
+@media(max-width: 680px) { .calc-grid { grid-template-columns: 1fr; } }
+
+.calc-material {
+display: flex;
+gap: 12px;
+align-items: center;
+padding: 16px;
+border-radius: 16px;
+cursor: pointer;
+border: 2px solid transparent;
+transition: all 0.2s;
+margin-bottom: 10px;
+}
+.calc-material:hover { background: var(–mint-light); border-color: var(–mint); }
+.calc-material.selected { background: var(–mint-light); border-color: var(–green-mid); }
+.calc-material .mat-icon { font-size: 2rem; }
+.calc-material .mat-name { font-weight: 700; color: var(–text-dark); }
+.calc-material .mat-hint { font-size: 0.8rem; color: var(–text-mid); }
+
+.calc-amount {
+margin-top: 24px;
+}
+.calc-amount label { display: block; font-weight: 700; margin-bottom: 12px; color: var(–text-dark); }
+
+.amount-slider {
+-webkit-appearance: none;
+width: 100%;
+height: 8px;
+border-radius: 4px;
+background: var(–mint-light);
+outline: none;
+margin-bottom: 8px;
+}
+.amount-slider::-webkit-slider-thumb {
+-webkit-appearance: none;
+width: 24px; height: 24px;
+border-radius: 50%;
+background: var(–green-deep);
+cursor: pointer;
+box-shadow: 0 4px 12px rgba(45,106,79,0.4);
+}
+.amount-val { font-family: ‘Unbounded’, sans-serif; font-size: 2rem; font-weight: 900; color: var(–green-deep); }
+.amount-unit { font-size: 0.9rem; color: var(–text-mid); margin-left: 6px; }
+
+.calc-results { }
+.result-card {
+background: linear-gradient(135deg, var(–green-deep), var(–green-mid));
+border-radius: 24px;
+padding: 32px;
+color: rgb(0, 0, 0);
+margin-bottom: 16px;
+}
+.result-icon { font-size: 2.5rem; margin-bottom: 12px; }
+.result-val { font-family: ‘Unbounded’, sans-serif; font-size: 2rem; font-weight: 900; color: var(–mint); }
+.result-desc { font-size: 0.9rem; opacity: 0.85; margin-top: 6px; }
+
+.result-mini {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 12px;
+}
+.result-mini-card {
+background: var(–mint-light);
+border-radius: 16px;
+padding: 20px;
+border: 1px solid var(–mint);
+}
+.result-mini-icon { font-size: 1.6rem; margin-bottom: 8px; }
+.result-mini-val { font-family: ‘Unbounded’, sans-serif; font-size: 1.1rem; font-weight: 700; color: var(–green-deep); }
+.result-mini-label { font-size: 0.75rem; color: var(–text-mid); margin-top: 4px; }
+
+/* ========== MAP ========== */
+.map-section-inner {
+background: white;
+border-radius: 32px;
+padding: 48px;
+box-shadow: 0 20px 60px rgba(45,106,79,0.1);
+}
+
+.map-placeholder {
+background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+border-radius: 24px;
+height: 280px;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+border: 2px dashed var(–mint);
+margin-bottom: 32px;
+position: relative;
+overflow: hidden;
+}
+.map-placeholder::before {
+content: ‘’;
+position: absolute;
+inset: 0;
+background: url(“data:image/svg+xml,%3Csvg xmlns=‘http://www.w3.org/2000/svg’ width=‘100’ height=‘100’%3E%3Ccircle cx=‘50’ cy=‘50’ r=‘2’ fill=’%232D6A4F’ opacity=‘0.2’/%3E%3C/svg%3E”) center/30px;
+}
+.map-emoji { font-size: 3rem; margin-bottom: 12px; }
+.map-label { font-family: ‘Unbounded’, sans-serif; color: var(–green-deep); font-size: 0.9rem; font-weight: 700; text-align: center; }
+.map-sub { color: var(–text-mid); font-size: 0.8rem; margin-top: 6px; }
+
+.points-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+.point-card {
+background: var(–sand);
+border-radius: 20px;
+padding: 20px;
+border: 1px solid var(–sand-dark);
+transition: all 0.2s;
+}
+.point-card:hover { transform: translateY(-4px); box-shadow: 0 12px 30px rgba(45,106,79,0.12); }
+.point-city { font-family: ‘Unbounded’, sans-serif; font-size: 0.85rem; font-weight: 700; color: var(–green-deep); margin-bottom: 6px; }
+.point-name { font-weight: 600; font-size: 0.9rem; color: var(–text-dark); margin-bottom: 4px; }
+.point-types { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+.point-tag {
+font-size: 0.65rem;
+padding: 3px 10px;
+border-radius: 20px;
+font-weight: 700;
+}
+.tag-plastic { background: #fff3e0; color: #e65100; }
+.tag-paper { background: #e3f2fd; color: #146509; }
+.tag-glass { background: #e8f5e9; color: #2e7d32; }
+.tag-metal { background: #fce4ec; color: #880e4f; }
+
+/* ========== FOOTER ========== */
+footer {
+background: var(–text-dark);
+color: rgba(0, 0, 0, 0.7);
+padding: 60px 40px 40px;
+text-align: center;
+}
+footer .foot-logo { font-family: ‘Unbounded’, sans-serif; font-size: 1.2rem; color: var(–mint); font-weight: 900; margin-bottom: 16px; }
+footer p { font-size: 0.85rem; line-height: 1.7; max-width: 500px; margin: 0 auto 32px; }
+footer .foot-copy { font-size: 0.75rem; opacity: 0.5; }
+
+/* ========== MISC ========== */
+.full-section { max-width: 100%; padding: 100px 0; }
+.full-section .section { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+
+@media(max-width: 768px) {
+nav { padding: 14px 20px; }
+.nav-links { display: none; }
+.live-counter { font-size: 0.8rem; padding: 12px 20px; bottom: 20px; }
+.game-bins { grid-template-columns: repeat(2, 1fr); }
+.calc-wrapper { padding: 28px 20px; }
+.map-section-inner { padding: 28px 20px; }
+.game-wrapper { padding: 24px 16px; }
+}
+
+.reveal {
+opacity: 0;
+transform: translateY(30px);
+transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.visible {
+opacity: 1;
+transform: translateY(0);
+}
+
+/* score popup */
+.score-popup {
+position: fixed;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+font-family: ‘Unbounded’, sans-serif;
+font-size: 3rem;
+font-weight: 900;
+pointer-events: none;
+z-index: 9999;
+opacity: 0;
+animation: scoreAnim 0.8s ease forwards;
+}
+.score-popup.correct { color: #4ade80; }
+.score-popup.wrong { color: #f87171; }
+@keyframes scoreAnim {
+0% { opacity: 1; transform: translate(-50%,-50%) scale(0.5); }
+50% { opacity: 1; transform: translate(-50%,-100%) scale(1.2); }
+100% { opacity: 0; transform: translate(-50%,-150%) scale(1); }
+}
+</style>
+
+</head>
+<body>
+
+<!-- NAV -->
+
+<nav id="main-nav">
+  <a href="#" class="nav-logo"><span>♻️</span>Жашыл келечек </a>
+  <div class="nav-links">
+    <a href="#sort-guide">Сортировка</a>
+    <a href="#game-section">Оюн</a>
+    <a href="#calculator">Калькулятор</a>
+    <a href="#collection-points">Пункттар</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+  <div class="hero-bg-shapes">
+    <div class="floating-item fi-1">🍃</div>
+    <div class="floating-item fi-2">♻️</div>
+    <div class="floating-item fi-3">🌱</div>
+    <div class="floating-item fi-4">🌍</div>
+    <div class="floating-item fi-5">🥤</div>
+    <div class="floating-item fi-6">📰</div>
+  </div>
+
+  <div class="hero-badge">🇰🇬 Экология · Кыргызстан</div>
+  <h1>Жашыл<span> келечек</span><br>сенден башталат</h1>
+  <p>Таштандыны туура сорттоо — бул кичинекей кадам, бирок экология үчүн чоң өзгөрүш. Биз менен баштайлы!</p>
+  <div class="hero-btns">
+    <a href="#game-section" class="btn-primary">🎮 Оюнду баштоо</a>
+    <a href="#sort-guide" class="btn-secondary">📋 Кантип сорттойбуз?</a>
+  </div>
+
+  <div class="live-counter">
+    <div class="live-dot"></div>
+    <span>Бүгүн баары бирге сорттошту:</span>
+    <strong id="live-kg">0 кг</strong>
+    <span>таштанды</span>
+  </div>
+</section>
+
+<!-- SORT GUIDE -->
+
+<div id="sort-guide" class="full-section" style="background: var(--sand);">
+  <div class="section reveal">
+    <div class="section-label">♻️ Гид</div>
+    <h2 class="section-title">Эмнени каякка таштайбыз?</h2>
+    <p class="section-sub">Таштандыны туура сорттоо үчүн баклар боюнча бөлүп, ар биринде эмне болорун билүү керек. Клик басып, маалымат алыңыз!</p>
+
+```
+<div class="bins-grid">
+  <!-- BLUE: Paper -->
+  <div class="bin-card bin-blue" onclick="toggleBin(this)">
+    <span class="bin-icon">📦</span>
+    <div class="bin-title">Көк бак</div>
+    <div class="bin-subtitle">Кагаз · Бумага</div>
+    <div style="font-size:0.8rem; opacity:0.8">Ачуу үчүн басыңыз ↓</div>
+    <div class="bin-items">
+      <h4>✅ Болот:</h4>
+      <div class="bin-item">Газета, журнал</div>
+      <div class="bin-item">Картон, коробка</div>
+      <div class="bin-item">Офистик кагаз</div>
+      <div class="bin-item">Китеп, дептер</div>
+      <h4 style="margin-top:12px">❌ Болбойт:</h4>
+      <div class="bin-item no">Ламинацияланган кагаз</div>
+      <div class="bin-item no">Терминалдын чектери</div>
+      <div class="bin-item no">Майланган кагаз</div>
+      <div class="bin-item no">Салфетка, кагаз мата</div>
+    </div>
+  </div>
+
+  <!-- YELLOW: Plastic -->
+  <div class="bin-card bin-yellow" onclick="toggleBin(this)">
+    <span class="bin-icon">🧴</span>
+    <div class="bin-title">Сары бак</div>
+    <div class="bin-subtitle">Пластик · Plastic</div>
+    <div style="font-size:0.8rem; opacity:0.8">Ачуу үчүн басыңыз ↓</div>
+    <div class="bin-items">
+      <h4>✅ Болот:</h4>
+      <div class="bin-item">Суу бөтөлкөлөрү (PET)</div>
+      <div class="bin-item">Шампунь, крем бөтөлкөлөрү</div>
+      <div class="bin-item">Пластик идиштер</div>
+      <div class="bin-item">Пакеттер, пленка</div>
+      <h4 style="margin-top:12px">❌ Болбойт:</h4>
+      <div class="bin-item no">Майланган пластик</div>
+      <div class="bin-item no">Тамак-аш калдыктары бар</div>
+      <div class="bin-item no">Полистирол (бөрпү)</div>
+    </div>
+  </div>
+
+  <!-- GREEN: Glass -->
+  <div class="bin-card bin-green" onclick="toggleBin(this)">
+    <span class="bin-icon">🍾</span>
+    <div class="bin-title">Жашыл бак</div>
+    <div class="bin-subtitle">Айнек · Стекло</div>
+    <div style="font-size:0.8rem; opacity:0.8">Ачуу үчүн басыңыз ↓</div>
+    <div class="bin-items">
+      <h4>✅ Болот:</h4>
+      <div class="bin-item">Айнек бөтөлкөлөр</div>
+      <div class="bin-item">Банкалар, банкеттер</div>
+      <div class="bin-item">Ичимдик чыныялары</div>
+      <h4 style="margin-top:12px">❌ Болбойт:</h4>
+      <div class="bin-item no">Лампочка</div>
+      <div class="bin-item no">Айна (зеркало)</div>
+      <div class="bin-item no">Керамика, фарфор</div>
+    </div>
+  </div>
+
+  <!-- BROWN: Organic -->
+  <div class="bin-card bin-brown" onclick="toggleBin(this)">
+    <span class="bin-icon">🍂</span>
+    <div class="bin-title">Күрөң бак</div>
+    <div class="bin-subtitle">Органика · Organic</div>
+    <div style="font-size:0.8rem; opacity:0.8">Ачуу үчүн басыңыз ↓</div>
+    <div class="bin-items">
+      <h4>✅ Болот:</h4>
+      <div class="bin-item">Жашылча, мөмө кабыктары</div>
+      <div class="bin-item">Тамак-аш калдыктары</div>
+      <div class="bin-item">Чай, кофе гущасы</div>
+      <div class="bin-item">Жалбырактар, чөп</div>
+      <h4 style="margin-top:12px">❌ Болбойт:</h4>
+      <div class="bin-item no">Эт, балык, сүйөк</div>
+      <div class="bin-item no">Дарылар</div>
+      <div class="bin-item no">Батарейкалар</div>
+    </div>
+  </div>
+</div>
+```
+
+  </div>
+</div>
+
+<!-- GAME -->
+
+<div id="game-section" class="full-section" style="background: linear-gradient(180deg, #e8f5e9, var(--sand));">
+  <div class="section reveal">
+    <div class="section-label">🎮 Мини-оюн</div>
+    <h2 class="section-title">Эко-баатыр болуп калгыла!</h2>
+    <p class="section-sub">Таштандыны туура бакка таштаңыз. Ар бир туура жооп — бир кг экология үчүн! Канча упай жыйнайсыз?</p>
+
+```
+<div class="game-wrapper">
+  <div id="game-start-screen" style="text-align:center; padding: 60px 20px;">
+    <div style="font-size:5rem; margin-bottom:20px">🎮</div>
+    <div style="font-family:'Unbounded',sans-serif; color:white; font-size:1.4rem; font-weight:900; margin-bottom:12px">Оюнга даярсызбы?</div>
+    <div style="color:rgba(255, 255, 255, 0.7); margin-bottom:32px; max-width:400px; margin-left:auto; margin-right:auto; line-height:1.6">Экранда таштанды пайда болот — туура бакты тандаңыз! 10 предмет берилет.</div>
+    <div class="game-bins" style="margin-bottom: 32px;">
+      <div class="game-bin gb-blue"><div class="bin-emoji">📦</div>Кагаз</div>
+      <div class="game-bin gb-yellow"><div class="bin-emoji">🧴</div>Пластик</div>
+      <div class="game-bin gb-green"><div class="bin-emoji">🍾</div>Айнек</div>
+      <div class="game-bin gb-brown"><div class="bin-emoji">🍂</div>Органика</div>
+    </div>
+    <button class="btn-start-game" onclick="startGame()">🚀 Баштоо!</button>
+  </div>
+
+  <div id="game-play-screen" style="display:none">
+    <div class="game-header">
+      <div class="game-title">🎮 Таштандыны сорттойлу!</div>
+      <div class="game-stats">
+        <div class="stat-box">
+          <div class="stat-val" id="score-display">0</div>
+          <div class="stat-label">Упай</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" id="item-display">1/10</div>
+          <div class="stat-label">Предмет</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" id="streak-display">0🔥</div>
+          <div class="stat-label">Сериал</div>
+        </div>
+      </div>
+    </div>
+
+    <div id="game-arena">
+      <div class="arena-flash" id="arena-flash"></div>
+      <div class="current-item-display" id="current-item-display">
+        <div class="game-idle-msg">⬇️ Баштоого басыңыз</div>
+      </div>
+    </div>
+
+    <div class="game-bins" id="game-bins-play">
+      <div class="game-bin gb-blue" onclick="guess('paper')"><div class="bin-emoji">📦</div>Кагаз</div>
+      <div class="game-bin gb-yellow" onclick="guess('plastic')"><div class="bin-emoji">🧴</div>Пластик</div>
+      <div class="game-bin gb-green" onclick="guess('glass')"><div class="bin-emoji">🍾</div>Айнек</div>
+      <div class="game-bin gb-brown" onclick="guess('organic')"><div class="bin-emoji">🍂</div>Органика</div>
+    </div>
+  </div>
+
+  <div id="game-result-screen" class="game-result">
+    <div class="result-emoji" id="result-emoji">🏆</div>
+    <div class="result-title" id="result-title">Азаматсыз!</div>
+    <div class="result-text" id="result-text">Сиз чыныгы эко-баатыр болдуңуз!</div>
+    <div class="result-stats">
+      <div class="result-stat">
+        <div class="result-stat-val" id="res-score">0</div>
+        <div class="result-stat-label">Упай</div>
+      </div>
+      <div class="result-stat">
+        <div class="result-stat-val" id="res-correct">0/10</div>
+        <div class="result-stat-label">Туура жооп</div>
+      </div>
+      <div class="result-stat">
+        <div class="result-stat-val" id="res-kg">0 кг</div>
+        <div class="result-stat-label">Сакталган</div>
+      </div>
+    </div>
+    <button class="btn-start-game" onclick="resetGame()">🔄 Дагы ойнойлу!</button>
+  </div>
+</div>
+```
+
+  </div>
+</div>
+
+<!-- CALCULATOR -->
+
+<div id="calculator" class="full-section" style="background: var(--sand);">
+  <div class="section reveal">
+    <div class="section-label">🧮 Эко-Калькулятор</div>
+    <h2 class="section-title">Сиздин таасириңиз канчалык?</h2>
+    <p class="section-sub">Кайра иштетүү менен канча суу, энергия жана дарак сактай аласыз — эсептеп көрүңүз!</p>
+
+```
+<div class="calc-wrapper">
+  <div class="calc-grid">
+    <div>
+      <div style="font-weight:700; font-size:0.85rem; text-transform:uppercase; letter-spacing:0.1em; color:var(--text-mid); margin-bottom:16px">Материал тандаңыз:</div>
+      <div class="calc-material selected" data-mat="paper" onclick="selectMat(this)">
+        <span class="mat-icon">📰</span>
+        <div>
+          <div class="mat-name">Кагаз</div>
+          <div class="mat-hint">Газета, картон, офистик кагаз</div>
+        </div>
+      </div>
+      <div class="calc-material" data-mat="plastic" onclick="selectMat(this)">
+        <span class="mat-icon">🧴</span>
+        <div>
+          <div class="mat-name">Пластик</div>
+          <div class="mat-hint">Бөтөлкөлөр, пакеттер</div>
+        </div>
+      </div>
+      <div class="calc-material" data-mat="glass" onclick="selectMat(this)">
+        <span class="mat-icon">🍾</span>
+        <div>
+          <div class="mat-name">Айнек</div>
+          <div class="mat-hint">Банкалар, бөтөлкөлөр</div>
+        </div>
+      </div>
+      <div class="calc-material" data-mat="metal" onclick="selectMat(this)">
+        <span class="mat-icon">🥫</span>
+        <div>
+          <div class="mat-name">Металл</div>
+          <div class="mat-hint">Консерва банкалары, аппараттар</div>
+        </div>
+      </div>
+
+      <div class="calc-amount">
+        <label>Салмагы: <span class="amount-val" id="kg-val">5</span><span class="amount-unit">кг</span></label>
+        <input type="range" class="amount-slider" id="kg-slider" min="1" max="100" value="5" oninput="updateCalc()">
+      </div>
+    </div>
+
+    <div class="calc-results" id="calc-results">
+      <!-- filled by JS -->
+    </div>
+  </div>
+</div>
+```
+
+  </div>
+</div>
+
+<!-- COLLECTION POINTS -->
+
+<div id="collection-points" class="full-section" style="background: linear-gradient(180deg, var(--sand), #e8f5e9);">
+  <div class="section reveal">
+    <div class="section-label">📍 Пункттар</div>
+    <h2 class="section-title">Таштандыны жыйноочу пункттар</h2>
+    <p class="section-sub">Бишкек жана башка шаарлардагы кайра иштетүү пункттары. Жакын пунктуңузду табыңыз!</p>
+
+```
+<div class="map-section-inner reveal">
+  <div class="map-placeholder">
+    <div class="map-emoji">🗺️</div>
+    <div class="map-label">Интерактивдүү карта</div>
+    <div class="map-sub">Google Maps же Yandex Maps менен интеграция болот</div>
+  </div>
+
+  <div class="points-grid">
+    <div class="point-card">
+      <div class="point-city">📍 Бишкек</div>
+      <div class="point-name">GreenLife Кайра иштетүү</div>
+      <div style="font-size:0.8rem; color:var(--text-mid)">Манас пр., 47</div>
+      <div class="point-types">
+        <span class="point-tag tag-plastic">Пластик</span>
+        <span class="point-tag tag-paper">Кагаз</span>
+        <span class="point-tag tag-metal">Металл</span>
+      </div>
+    </div>
+    <div class="point-card">
+      <div class="point-city">📍 Бишкек</div>
+      <div class="point-name">EcoBishkek Пункту</div>
+      <div style="font-size:0.8rem; color:var(--text-mid)">Ахунбаев к., 109</div>
+      <div class="point-types">
+        <span class="point-tag tag-glass">Айнек</span>
+        <span class="point-tag tag-plastic">Пластик</span>
+      </div>
+    </div>
+    <div class="point-card">
+      <div class="point-city">📍 Ош</div>
+      <div class="point-name">Ош Эко-Пункту</div>
+      <div style="font-size:0.8rem; color:var(--text-mid)">Навои к., 15</div>
+      <div class="point-types">
+        <span class="point-tag tag-paper">Кагаз</span>
+        <span class="point-tag tag-metal">Металл</span>
+      </div>
+    </div>
+    <div class="point-card">
+      <div class="point-city">📍 Жалал-Абад</div>
+      <div class="point-name">Жашыл Шаар</div>
+      <div style="font-size:0.8rem; color:var(--text-mid)">Ленин пр., 3</div>
+      <div class="point-types">
+        <span class="point-tag tag-plastic">Пластик</span>
+        <span class="point-tag tag-glass">Айнек</span>
+      </div>
+    </div>
+    <div class="point-card">
+      <div class="point-city">📍 Каракол</div>
+      <div class="point-name">Иссык-Куль Эко</div>
+      <div style="font-size:0.8rem; color:var(--text-mid)">Токтогул к., 22</div>
+      <div class="point-types">
+        <span class="point-tag tag-paper">Кагаз</span>
+        <span class="point-tag tag-plastic">Пластик</span>
+      </div>
+    </div>
+    <div class="point-card">
+      <div class="point-city">📍 Токмок</div>
+      <div class="point-name">Токмок Кайра Иштетүү</div>
+      <div style="font-size:0.8rem; color:var(--text-mid)">Борбор аянт, 1</div>
+      <div class="point-types">
+        <span class="point-tag tag-metal">Металл</span>
+        <span class="point-tag tag-glass">Айнек</span>
+      </div>
+    </div>
+  </div>
+</div>
+```
+
+  </div>
+</div>
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="foot-logo">♻️ Жашыл келечек</div>
+  <p>Кыргызстандын жаратылышын кайра жаңыртуу — биздин жалпы максат. Ар бир туура таштанды — жашыл келечегибизге кадам.</p>
+  <div class="foot-copy">©️ 2026 Жашыл келечек · Экологиялык маалымат платформасы 🌍</div>
+</footer>
+
+<script>
+// =====================
+// LIVE COUNTER
+// =====================
+let liveKg = 1247;
+setInterval(() => {
+  liveKg += Math.floor(Math.random() * 3) + 1;
+  document.getElementById('live-kg').textContent = liveKg.toLocaleString('ru') + ' кг';
+}, 3000);
+document.getElementById('live-kg').textContent = liveKg.toLocaleString('ru') + ' кг';
+
+// =====================
+// NAV SCROLL
+// =====================
+window.addEventListener('scroll', () => {
+  document.getElementById('main-nav').classList.toggle('scrolled', window.scrollY > 60);
+});
+
+// =====================
+// REVEAL ON SCROLL
+// =====================
+const revealEls = document.querySelectorAll('.reveal');
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if(e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+}, { threshold: 0.1 });
+revealEls.forEach(el => io.observe(el));
+
+// =====================
+// BIN TOGGLE
+// =====================
+function toggleBin(card) {
+  const items = card.querySelector('.bin-items');
+  const isOpen = items.classList.contains('show');
+  document.querySelectorAll('.bin-items').forEach(i => i.classList.remove('show'));
+  document.querySelectorAll('.bin-card').forEach(c => c.classList.remove('active'));
+  if (!isOpen) {
+    items.classList.add('show');
+    card.classList.add('active');
+  }
+}
+
+// =====================
+// GAME LOGIC
+// =====================
+const trashItems = [
+  { emoji: '📰', name: 'Газета', cat: 'paper', hint: 'Кагаз' },
+  { emoji: '🧴', name: 'Шампунь бөтөлкөсү', cat: 'plastic', hint: 'Пластик' },
+  { emoji: '🍾', name: 'Айнек бөтөлкө', cat: 'glass', hint: 'Айнек' },
+  { emoji: '🍎', name: 'Алманын кабыгы', cat: 'organic', hint: 'Органика' },
+  { emoji: '📦', name: 'Картон коробка', cat: 'paper', hint: 'Кагаз' },
+  { emoji: '🥤', name: 'Суу бөтөлкөсү', cat: 'plastic', hint: 'Пластик' },
+  { emoji: '🍌', name: 'Банан кабыгы', cat: 'organic', hint: 'Органика' },
+  { emoji: '🫙', name: 'Айнек банка', cat: 'glass', hint: 'Айнек' },
+  { emoji: '🗞️', name: 'Журнал', cat: 'paper', hint: 'Кагаз' },
+  { emoji: '🥬', name: 'Жашылча калдыгы', cat: 'organic', hint: 'Органика' },
+];
+
+let gameScore = 0;
+let gameItem = 0;
+let gameCorrect = 0;
+let gameStreak = 0;
+let currentTrash = null;
+let shuffledItems = [];
+
+function shuffle(arr) {
+  const a = [...arr];
+  for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}
+  return a;
+}
+
+function startGame() {
+  gameScore = 0; gameItem = 0; gameCorrect = 0; gameStreak = 0;
+  shuffledItems = shuffle(trashItems);
+  document.getElementById('game-start-screen').style.display = 'none';
+  document.getElementById('game-play-screen').style.display = 'block';
+  document.getElementById('game-result-screen').classList.remove('show');
+  showNextItem();
+}
+
+function showNextItem() {
+  if (gameItem >= 10) { showResult(); return; }
+  currentTrash = shuffledItems[gameItem % shuffledItems.length];
+  updateStats();
+  const arena = document.getElementById('current-item-display');
+  arena.innerHTML = `
+    <div class="current-emoji">${currentTrash.emoji}</div>
+    <div class="current-name">${currentTrash.name}</div>
+    <div class="current-hint">Туура бакты тандаңыз!</div>
+  `;
+}
+
+function updateStats() {
+  document.getElementById('score-display').textContent = gameScore;
+  document.getElementById('item-display').textContent = (gameItem+1) + '/10';
+  document.getElementById('streak-display').textContent = gameStreak + '🔥';
+}
+
+function guess(cat) {
+  if (!currentTrash) return;
+  const bins = document.querySelectorAll('#game-bins-play .game-bin');
+  const catMap = { paper: 0, plastic: 1, glass: 2, organic: 3 };
+  const correct = cat === currentTrash.cat;
+  
+  bins[catMap[cat]].classList.add('hit');
+  setTimeout(() => bins[catMap[cat]].classList.remove('hit'), 400);
+
+  if (correct) {
+    gameScore += 10 + (gameStreak >= 2 ? 5 : 0);
+    gameCorrect++;
+    gameStreak++;
+    showFlash('rgba(74,222,128,0.4)', true, '+' + (gameStreak >= 2 ? '15' : '10'));
+  } else {
+    gameStreak = 0;
+    showFlash('rgba(248,113,113,0.4)', false, '✗');
+  }
+
+  gameItem++;
+  
+  if (gameItem < 10) {
+    setTimeout(() => showNextItem(), 600);
+  } else {
+    setTimeout(() => showResult(), 700);
+  }
+  updateStats();
+}
+
+function showFlash(color, correct, txt) {
+  const flash = document.getElementById('arena-flash');
+  flash.style.background = color;
+  flash.style.opacity = '1';
+  setTimeout(() => flash.style.opacity = '0', 400);
+
+  const popup = document.createElement('div');
+  popup.className = 'score-popup ' + (correct ? 'correct' : 'wrong');
+  popup.textContent = txt;
+  document.body.appendChild(popup);
+  setTimeout(() => popup.remove(), 900);
+}
+
+function showResult() {
+  document.getElementById('game-play-screen').style.display = 'none';
+  const resultScreen = document.getElementById('game-result-screen');
+  resultScreen.classList.add('show');
+
+  const pct = gameCorrect / 10;
+  let emoji, title, text;
+  if (pct >= 0.9) { emoji='🏆'; title='Азаматсыз! Эко-Баатыр!'; text='Сиз чыныгы экология баатыры болдуңуз! 10 кг таштандыны туура сорттодуңуз — бул 2 даракты сактап калганга барабар.'; }
+  else if (pct >= 0.6) { emoji='🌱'; title='Жакшы! Жашыл Досконол!'; text='Дагы бир аз машыкса, чыныгы баатыр болосуз! Сортировка — машыгуу менен оңойлойт.'; }
+  else { emoji='📚'; title='Машыгып коюңуз!'; text='Сортировка гидин карап чыгыңыз жана дагы ойнойлу. Биз баарыбыз үйрөнүп жатабыз!'; }
+
+  document.getElementById('result-emoji').textContent = emoji;
+  document.getElementById('result-title').textContent = title;
+  document.getElementById('result-text').textContent = text;
+  document.getElementById('res-score').textContent = gameScore;
+  document.getElementById('res-correct').textContent = gameCorrect + '/10';
+  document.getElementById('res-kg').textContent = gameCorrect + ' кг';
+
+  liveKg += gameCorrect;
+  document.getElementById('live-kg').textContent = liveKg.toLocaleString('ru') + ' кг';
+}
+
+function resetGame() {
+  document.getElementById('game-result-screen').classList.remove('show');
+  document.getElementById('game-start-screen').style.display = 'block';
+  document.getElementById('game-play-screen').style.display = 'none';
+}
+
+// =====================
+// CALCULATOR
+// =====================
+const matData = {
+  paper:   { water: 26, energy: 4.1, co2: 1.1, trees: 0.017, icon: '📰', name: 'Кагаз' },
+  plastic: { water: 100, energy: 5.8, co2: 1.5, trees: 0, icon: '🧴', name: 'Пластик' },
+  glass:   { water: 5, energy: 1.2, co2: 0.3, trees: 0, icon: '🍾', name: 'Айнек' },
+  metal:   { water: 40, energy: 14, co2: 1.9, trees: 0, icon: '🥫', name: 'Металл' }
+};
+
+let selectedMat = 'paper';
+
+function selectMat(el) {
+  document.querySelectorAll('.calc-material').forEach(m => m.classList.remove('selected'));
+  el.classList.add('selected');
+  selectedMat = el.dataset.mat;
+  updateCalc();
+}
+
+function updateCalc() {
+  const kg = parseInt(document.getElementById('kg-slider').value);
+  document.getElementById('kg-val').textContent = kg;
+  const d = matData[selectedMat];
+  const water = (d.water * kg).toFixed(0);
+  const energy = (d.energy * kg).toFixed(1);
+  const co2 = (d.co2 * kg).toFixed(1);
+  const trees = d.trees > 0 ? Math.round(d.trees * kg) : null;
+
+  document.getElementById('calc-results').innerHTML = `
+    <div>
+      <div class="result-card">
+        <div class="result-icon">💧</div>
+        <div class="result-val">${Number(water).toLocaleString('ru')} л</div>
+        <div class="result-desc">Суу үнөмдөлөт — ${kg} кг ${d.name.toLowerCase()} кайра иштеткенде</div>
+      </div>
+      <div class="result-mini">
+        <div class="result-mini-card">
+          <div class="result-mini-icon">⚡</div>
+          <div class="result-mini-val">${energy} кВтч</div>
+          <div class="result-mini-label">Энергия үнөмдөлөт</div>
+        </div>
+        <div class="result-mini-card">
+          <div class="result-mini-icon">🌫️</div>
+          <div class="result-mini-val">${co2} кг</div>
+          <div class="result-mini-label">CO₂ азаят</div>
+        </div>
+        ${trees ? `
+        <div class="result-mini-card" style="grid-column: span 2">
+          <div class="result-mini-icon">🌳</div>
+          <div class="result-mini-val">${trees} дарак</div>
+          <div class="result-mini-label">Сакталат — ${kg} кг кагаз кайра иштеткенде</div>
+        </div>` : ''}
+      </div>
+    </div>
+  `;
+}
+
+updateCalc();
+</script>
+
+</body>
+</html>
